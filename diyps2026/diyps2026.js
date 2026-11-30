@@ -14,7 +14,7 @@ function preload() {
 }
 function setup() {
 createCanvas(600, 600);  // canvas size
-background(pink);   // use our background screen color
+background(screenbg);   // use our background screen color
 
 }
 
